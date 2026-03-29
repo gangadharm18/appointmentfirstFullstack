@@ -1,0 +1,11 @@
+form>button{
+    float: right;
+   
+}
+li{
+    margin-bottom: 15px;
+}
+li>button{
+    margin-right: 10px;
+    
+}
